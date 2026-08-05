@@ -61,12 +61,20 @@ Data Analysis
 - Evaluated models using classification metrics
 - Performed hyperparameter tuning
 
+<img width="570" height="457" alt="image" src="https://github.com/user-attachments/assets/a27bd258-28e5-44e3-9942-3f169c74cacf" />
+<img width="846" height="547" alt="image" src="https://github.com/user-attachments/assets/6422380c-75a3-4002-8692-6a4f0541916b" />
+![image.png](attachment:image.png)
+
+
 #### Task 2 – Power BI Dashboard
 - Imported and cleaned data
 - Created KPI cards
 - Created interactive charts
 - Added slicers and filters
 - Built Customer Churn Analysis Dashboard
+
+<img width="1331" height="746" alt="image" src="https://github.com/user-attachments/assets/1a047aa5-3647-426f-8ee4-1d4c0a0369c6" />
+
 
 ## Outcome
 
