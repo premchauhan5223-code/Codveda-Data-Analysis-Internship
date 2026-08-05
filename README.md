@@ -20,7 +20,7 @@ Data Analysis
 
 ## Projects
 
-### Level 1 – Basic
+## Level 1 – Basic
 
 #### Task 1 – Data Cleaning and Preprocessing
 - Loaded raw dataset using Pandas
@@ -36,7 +36,7 @@ Data Analysis
 - Analyzed correlations
 - Identified patterns and trends
 
-### Level 2 – Intermediate
+## Level 2 – Intermediate
 
 #### Task 1 – Regression Analysis
 - Split data into training and testing sets
@@ -50,7 +50,7 @@ Data Analysis
 - Performed time-series decomposition
 - Applied moving average smoothing
 
-### Level 3 – Advanced
+## Level 3 – Advanced
 
 #### Task 1 – Predictive Modeling
 - Preprocessed categorical variables
